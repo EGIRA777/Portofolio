@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Professional Portfolio Showcase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#b7c8e1",
+                    "on-primary-fixed": "#001a42",
+                    "on-primary": "#002e6a",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "outline": "#8c909f",
+                    "inverse-primary": "#005ac2",
+                    "surface-container-lowest": "#0b0e15",
+                    "on-tertiary": "#502400",
+                    "on-primary-fixed-variant": "#004395",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "surface-container-high": "#272a31",
+                    "inverse-surface": "#e1e2ec",
+                    "on-surface-variant": "#c2c6d6",
+                    "primary-fixed-dim": "#adc6ff",
+                    "surface-variant": "#32353c",
+                    "tertiary-fixed": "#ffdcc6",
+                    "inverse-on-surface": "#2e3038",
+                    "secondary-container": "#3a4a5f",
+                    "on-surface": "#e1e2ec",
+                    "surface-dim": "#10131a",
+                    "surface-container": "#1d2027",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "on-background": "#e1e2ec",
+                    "on-secondary-container": "#a9bad3",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "primary-container": "#4d8eff",
+                    "surface-bright": "#363941",
+                    "on-tertiary-fixed": "#311400",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-primary-container": "#00285d",
+                    "outline-variant": "#424754",
+                    "tertiary-container": "#df7412",
+                    "surface-tint": "#adc6ff",
+                    "surface-container-highest": "#32353c",
+                    "background": "#10131a",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-tertiary-container": "#461f00",
+                    "error-container": "#93000a",
+                    "primary": "#adc6ff",
+                    "tertiary": "#ffb786",
+                    "surface-container-low": "#191b23",
+                    "surface": "#10131a",
+                    "on-error-container": "#ffdad6",
+                    "on-error": "#690005",
+                    "on-secondary": "#213145"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "1rem",
+                    "container-padding-mobile": "1.5rem",
+                    "section-gap-desktop": "8rem",
+                    "base": "8px",
+                    "container-padding-desktop": "4rem",
+                    "section-gap-mobile": "4rem"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md-mobile": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["30px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #10131a;
+            color: #e1e2ec;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-card {
+            background: rgba(30, 32, 39, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm flex items-center justify-between px-gutter h-16 w-full">
+<div class="font-headline-md-mobile text-headline-md-mobile font-bold text-on-surface dark:text-on-surface">Portfolio</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary/30">
+<img src="img/my pictures.png" data-alt="A professional close-up portrait of a UI/UX designer with a friendly expression, captured in high-resolution with soft studio lighting. The background is a clean, dark charcoal gray that complements the minimalist portfolio aesthetic. The subject is wearing a modern, dark-colored professional shirt. The overall mood is sophisticated and approachable, consistent with a high-end creative professional's digital presence."/>
+</div>
+<button class="text-on-surface-variant hover:bg-surface-variant/50 transition-colors duration-300 p-2 rounded-lg scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="px-container-padding-mobile py-section-gap-mobile flex flex-col items-center text-center">
+<div class="relative mb-8">
+<div class="w-32 h-32 rounded-full border-2 border-primary p-1">
+<img src="img/my pictures.png" class="w-full h-full object-cover rounded-full" data-alt="A striking professional headshot of a creative professional in a studio setting. The lighting is dramatic and low-key, highlighting the subject's features against a dark, textured backdrop. The image utilizes a cool color palette with subtle blue highlights to match the electric blue branding of the portfolio. The subject exudes confidence and technological fluency, perfectly aligning with the modern minimalist UI design"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary text-on-primary-container p-1 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile mb-4">Hi, I'm EGIRA</h1>
+<p class="text-on-surface-variant mb-8 max-w-sm">Senior UI/UX Designer specializing in building high-fidelity digital experiences and modular design systems.</p>
+<a class="bg-primary-container text-on-primary-container px-8 py-4 rounded-xl font-label-sm text-label-sm font-bold shadow-lg shadow-primary/20 scale-95 active:scale-90 transition-all" href="#work">
+                VIEW MY WORK
+            </a>
+</section>
+<!-- About / Skills Section -->
+<section class="px-container-padding-mobile py-section-gap-mobile bg-surface-container-low" id="bio">
+<h2 class="font-headline-md-mobile text-headline-md-mobile mb-6">About &amp; Skills</h2>
+<p class="text-on-surface-variant mb-8">With over 8 years of experience, I blend technical precision with creative intuition to solve complex user problems.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+<span class="font-label-sm text-label-sm">Development</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">draw</span>
+<span class="font-label-sm text-label-sm">UI Design</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+<span class="font-label-sm text-label-sm">User Research</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Motion Design</span>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="px-container-padding-mobile py-section-gap-mobile" id="work">
+<h2 class="font-headline-md-mobile text-headline-md-mobile mb-8">Selected Projects</h2>
+<div class="space-y-8">
+<!-- Project Card 1 -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="aspect-video w-full overflow-hidden">
+<img alt="Fintech App" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, minimalist mobile application interface for a fintech dashboard, displayed on a high-resolution screen. The design features sophisticated data visualizations, glassmorphic card elements, and a deep charcoal background with electric blue accents. Soft, diffused lighting hits the screen, highlighting the premium tactile feel of the UI. The composition is artistic and professional, showcasing high-end digital craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsvOzGFLONXjBms6yE7Vij6Y_5MzqPlOJvaFHTvCArzXPwTLZTny6XTnW9ChqKtmrpYGySmbB9WTmwkjLK2TrOC38IEIHB-00QjM8eblRRT9jkorPvVaC5bMsasSNcoRzCd1caRmo0FF5FEqQMmfQ0RNzhypQIKdDMHFyQnN3BEVVLM1uS7XglOVp-xHyK-H0_dU0oMkz7cuKlDzP3dAOENF_jYRLACyMtqobjGgxIifPeF5mEAuhVkwPyiDRo-NFtB53Cc_GmPw"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-1 bg-primary/10 text-primary text-[10px] uppercase font-bold rounded">Fintech</span>
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-[10px] uppercase font-bold rounded">2024</span>
+</div>
+<h3 class="font-headline-md-mobile text-headline-md-mobile mb-2">Nexus Wallet</h3>
+<p class="text-on-surface-variant text-sm mb-6">A complete overhaul of a decentralized finance application, focusing on accessibility and seamless transactions.</p>
+<a class="inline-flex items-center text-primary font-label-sm text-label-sm gap-2" href="#">
+                            VIEW PROJECT <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="aspect-video w-full overflow-hidden">
+<img alt="E-commerce UI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A high-end e-commerce website layout showcasing luxury furniture in a minimalist digital environment. The UI features generous whitespace, elegant typography, and smooth micro-interactions. The color palette is dominated by deep grays and muted blues, creating a sense of calm and exclusivity. The image is captured from an isometric perspective, emphasizing the depth and glassmorphic layers of the modern web design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-hEY22VfI9HXjGtBmBl3b7MyuZrgQeW2jeu6TWN289XYbImJ53G6ngfkTmCMqsyrrD1prcNioyS0YHtEPK_IVbY5U4BK79Oli4tc3cmDuCyPS9LB4LpM4oaUvjgLHrKjPX2Db0RUr606mVilAAucmHzUyWV81FoYe7xjDZuCTEUtbDEVeRNL6DmtUvJrYtUZWGGb2AmM2zc-fmRMfjKMQPWzx--rfzm902gdyD_tCKhmpjNEXvtieRbP4x8Wgo8AxIXL0zrUbVQ"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-1 bg-primary/10 text-primary text-[10px] uppercase font-bold rounded">Retail</span>
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-[10px] uppercase font-bold rounded">2023</span>
+</div>
+<h3 class="font-headline-md-mobile text-headline-md-mobile mb-2">Luxe Interiors</h3>
+<p class="text-on-surface-variant text-sm mb-6">Designing a premium e-commerce experience for high-end sustainable furniture brands.</p>
+<a class="inline-flex items-center text-primary font-label-sm text-label-sm gap-2" href="#">
+                            VIEW PROJECT <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-container-padding-mobile py-section-gap-mobile" id="mail">
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="font-headline-md-mobile text-headline-md-mobile mb-2">Let's Connect</h2>
+<p class="text-on-surface-variant mb-8">Currently open to new projects and collaborations. Drop me a line!</p>
+<form class="space-y-6">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface block mb-2">Name</label>
+<input class="w-full bg-surface-container border-none rounded-xl focus:ring-2 focus:ring-primary text-on-surface px-4 py-3" placeholder="Your name" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface block mb-2">Email</label>
+<input class="w-full bg-surface-container border-none rounded-xl focus:ring-2 focus:ring-primary text-on-surface px-4 py-3" placeholder="email@example.com" type="email"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface block mb-2">Message</label>
+<textarea class="w-full bg-surface-container border-none rounded-xl focus:ring-2 focus:ring-primary text-on-surface px-4 py-3" placeholder="Tell me about your project..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-xl font-bold font-label-sm text-label-sm shadow-lg shadow-primary/20 scale-95 active:scale-90 transition-all flex items-center justify-center gap-2" type="submit">
+                        SEND MESSAGE <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-outline-variant/10 mt-section-gap-mobile flex flex-col items-center gap-4 py-10 w-full px-gutter bg-surface dark:bg-surface">
+<div class="font-headline-md text-primary">Portfolio</div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-sm text-label-sm" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-sm text-label-sm" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-sm text-label-sm" href="#">Dribbble</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 Professional by.EGIRA</p>
+</footer>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-t border-outline-variant/20 shadow-2xl flex justify-around items-center h-20 w-full px-4 pb-safe">
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary bg-primary-container/20 rounded-xl px-4 py-1 Active: translate-y-[-2px] transition-transform" href="#work">
+<span class="material-symbols-outlined">work</span>
+<span class="font-label-sm text-label-sm">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:text-primary transition-all duration-200" href="#bio">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-sm text-label-sm">Skills</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:text-primary transition-all duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Bio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:text-primary transition-all duration-200" href="#mail">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-sm text-label-sm">Mail</span>
+</a>
+</nav>
+<script>
+        // Simple active state toggle logic for navigation
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                navLinks.forEach(l => {
+                    l.classList.remove('text-primary', 'bg-primary-container/20');
+                    l.classList.add('text-on-surface-variant');
+                });
+                link.classList.add('text-primary', 'bg-primary-container/20');
+                link.classList.remove('text-on-surface-variant');
+            });
+        });
+
+        // Add subtle parallax effect on project cards
+        document.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.glass-card');
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if(rect.top < window.innerHeight && rect.bottom > 0) {
+                    const shift = (rect.top - window.innerHeight / 2) * 0.05;
+                    // card.style.transform = `translateY(${shift}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>
